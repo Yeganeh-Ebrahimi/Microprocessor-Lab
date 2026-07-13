@@ -1,0 +1,35 @@
+## IAR Embedded Workbench (EWARM) Artifacts
+**/Debug/
+**/Release/
+**/*.o
+**/*.d
+**/*.su
+**/*.pbi
+**/*.pbd
+**/*.browse
+**/*.cout
+**/*.dep
+**/*.sim
+**/*.ewt
+*.ewp.backup*
+
+## STM32CubeIDE / GCC Build Artifacts
+**/*.elf
+**/*.map
+**/*.hex
+**/*.bin
+**/.assignment
+**/.settings/
+**/*.launch
+
+## Proteus Simulation Cache & Temporary Files
+**/*.pwi
+**/*.bak
+**/*.pdf
+**/Last Loaded*
+
+## OS and General Temp Files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
